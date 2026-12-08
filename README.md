@@ -91,7 +91,7 @@ npm run preview  # 预览构建产物
 观看页提供「⭐ 收藏到 KikiReel」按钮，落地链接模板配置于 `src/data/site-config.json`：
 
 ```
-https://play.kk17.net/family/video-search/?keyword={url}&source={source}#/search
+https://app.kikireel.tv/family/video-search/?keyword={url}&source={source}#/search
 ```
 
 `{url}` 为 encodeURIComponent 后的视频原链，`{source}` 为 `bilibili` / `youtube`。模板留空则隐藏按钮。
