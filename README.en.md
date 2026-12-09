@@ -95,7 +95,7 @@ See [docs/data-sources.md](docs/data-sources.md) for source lists and reachabili
 Every watch page has a "⭐ Save to KikiReel" button configured in `src/data/site-config.json`:
 
 ```
-https://play.kk17.net/family/video-search/?keyword={url}&source={source}#/search
+https://app.kikireel.tv/family/video-search/?keyword={url}&source={source}#/search
 ```
 
 `{url}` is the encodeURIComponent-ed original video link; `{source}` is `bilibili` / `youtube`. Leave empty to hide the button.

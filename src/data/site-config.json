@@ -1,4 +1,4 @@
 {
-  "kikireel_url_template": "https://play.kk17.net/family/video-search/?keyword={url}&source={source}#/search",
-  "_comment": "KikiReel 收藏落地链接模板。{url} = encodeURIComponent(视频原链)，{source} = bilibili / youtube。格式由家长 2026-11-06 提供（RIGE-703 线程留档）。留空字符串则隐藏按钮。"
+  "kikireel_url_template": "https://app.kikireel.tv/family/video-search/?keyword={url}&source={source}#/search",
+  "_comment": "KikiReel 收藏落地链接模板。{url} = encodeURIComponent(视频原链)，{source} = bilibili / youtube。格式由家长 2026-11-06 提供（RIGE-703 线程留档），域名 2026-12-08 迁 app.kikireel.tv（RIGE-4126）。留空字符串则隐藏按钮。"
 }
